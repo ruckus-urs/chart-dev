@@ -270,3 +270,13 @@ spec:
                 secretKeyRef:
                   name: urs-secret
                   key: AP_ONLINE_PASSWORD
+            - name: AP_CREDENTIAL_MOBILE_PAYLOAD_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: urs-secret
+                  key: AP_CREDENTIAL_MOBILE_PAYLOAD_KEY
+            - name: AP_CREDENTIAL_MOBILE_KEY_ID
+              valueFrom:
+                secretKeyRef:
+                  name: urs-secret
+                  key: AP_CREDENTIAL_MOBILE_KEY_ID
